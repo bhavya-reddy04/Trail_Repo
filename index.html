@@ -1,0 +1,23 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <title>Event Registration</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <h2>Register for an event</h2>
+        <form action="/register" method="post">
+            <input type="text" name="name" placeholder="Full name" required><br><br>
+            <input type="email" name="email" placeholder="Email" required><br><br>
+            <input type="tel" name="phone(10 digits)" pattern="[0-9]{10}" required><br><br>
+            <select name="Event" required>
+                <option value=" ">Select an Event</option>
+                <option value="Coding">Coding</option>
+                <option value="Quiz">Quiz</option>
+                <option value="Treasure Hunt">Treasure Hunt</option>
+            </select><br><br>
+            <button type="submit">Register</button>
+        </form>
+        <script src="script.js"></script>
+    </body>
+</html>
